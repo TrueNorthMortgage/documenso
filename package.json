@@ -105,7 +105,7 @@
     "@lingui/core": "^5.6.0",
     "@prisma/extension-read-replicas": "^0.4.1",
     "ai": "^7.0.90",
-    "cron-parser": "^5.5.0",
+    "cron-parser": "^5.10.1",
     "luxon": "^3.7.2",
     "react": "^18",
     "sharp": "0.35.5",
@@ -131,7 +131,7 @@
     },
     "@hono/vite-dev-server": {
       "@hono/node-server": "2.1.6",
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.25"
     },
     "html-to-text@^9": "10.0.1",
     "systeminformation@^5": "5.33.16",
@@ -143,14 +143,19 @@
     "fumadocs-mdx": {
       "zod": "^4.6.6"
     },
-    "axios": "1.20.0",
+    "axios": "1.22.0",
+    "protobufjs@^7": "7.6.6",
+    "semver@^7": "7.8.6",
+    "@httptoolkit/websocket-stream": {
+      "ws": "7.5.14"
+    },
     "source-map-js": "1.2.2",
     "brace-expansion@^1": "1.1.21",
     "brace-expansion@^2": "2.1.7",
     "brace-expansion@^5": "5.0.12",
     "@grpc/grpc-js": "1.14.6",
     "fast-copy@^3": "3.1.0",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.1.8",
     "@anatine/zod-openapi": {
       "ts-deepmerge": "8.0.0"
     }
